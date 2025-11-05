@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educação Empreendedora - Resumos Completos</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        
+        .topic-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid var(--secondary-color);
+        }
+        
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .topic-header {
+            background: var(--primary-color);
+            color: white;
+            padding: 1.2rem;
+        }
+        
+        .topic-header h2 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .topic-number {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .topic-content {
+            padding: 1.5rem;
+        }
+        
+        .topic-content h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            border-bottom: 2px solid var(--light-color);
+            padding-bottom: 0.5rem;
+        }
+        
+        .topic-content ul {
+            list-style-type: none;
+            margin-left: 0;
+        }
+        
+        .topic-content li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .topic-content li:before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .key-points {
+            background-color: #e8f4fc;
+            border-left: 4px solid var(--secondary-color);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .key-points h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .highlight {
+            background-color: #fff8e1;
+            border-left: 4px solid var(--warning-color);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .highlight h4 {
+            color: #e65100;
+            margin-bottom: 0.5rem;
+        }
+        
+        .bizu {
+            background-color: #e8f5e9;
+            border-left: 4px solid var(--success-color);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .bizu h4 {
+            color: #2e7d32;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .topics-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Educação Empreendedora - Resumos Completos</h1>
+            <p>Fundamentos da Educação Empreendedora - Concurso Público</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="topics-grid">
+            <!-- Tópico 1 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 1</div>
+                    <h2>Fundamentos da Educação Empreendedora</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Introdução:</strong> Conceitos básicos, histórico e relevância do empreendedorismo na educação</li>
+                        <li><strong>Contexto Escolar:</strong> Como implementar o empreendedorismo no ambiente educacional</li>
+                        <li><strong>Cultura Empreendedora:</strong> Desenvolvimento de mentalidade de crescimento e resiliência</li>
+                        <li><strong>Diferenças:</strong> Distinção entre empreendedorismo tradicional e educacional</li>
+                        <li><strong>Competências:</strong> Criatividade, inovação, liderança, resiliência e proatividade</li>
+                        <li><strong>Projeto de Vida:</strong> Integração do empreendedorismo com planejamento pessoal</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O empreendedorismo educacional foca no desenvolvimento de competências para a vida, não apenas para negócios. A mentalidade de crescimento é fundamental para superar desafios.</p>
+                    </div>
+                    
+                    <div class="bizu">
+                        <h4>BIZU</h4>
+                        <p>Lembre-se: Educação Empreendedora ≠ Ensino de Abrir Empresas. É sobre desenvolver competências para a vida!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 2 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 2</div>
+                    <h2>Empreendedorismo e Tipos de Empreendedorismo</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Conceitos Fundamentais:</strong> Definições e evolução do empreendedorismo</li>
+                        <li><strong>Perfil Empreendedor:</strong> Características, habilidades e atitudes do empreendedor</li>
+                        <li><strong>Tipos:</strong> Negócios, social, corporativo, digital, cultural</li>
+                        <li><strong>Intraempreendedorismo:</strong> Empreendedorismo dentro de organizações</li>
+                        <li><strong>Motivação:</strong> Empreendedorismo por necessidade vs. oportunidade</li>
+                        <li><strong>Oportunidades:</strong> Identificação e análise de mercado e público-alvo</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O intraempreendedorismo é tão importante quanto abrir um negócio próprio. Identificar oportunidades requer análise constante do mercado.</p>
+                    </div>
+                    
+                    <div class="highlight">
+                        <h4>DICA</h4>
+                        <p>O empreendedor por oportunidade geralmente tem melhor preparo e maiores chances de sucesso que o por necessidade.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 3 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 3</div>
+                    <h2>Empreendedorismo Social e Sustentável</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Conceito:</strong> Empreendedorismo com foco em impacto social positivo</li>
+                        <li><strong>Características:</strong> Negócios sociais e economia solidária</li>
+                        <li><strong>Sustentabilidade:</strong> Triple bottom line (econômico, social, ambiental)</li>
+                        <li><strong>ODS:</strong> Relação com Objetivos de Desenvolvimento Sustentável da ONU</li>
+                        <li><strong>Inovação Social:</strong> Novas soluções para problemas sociais</li>
+                        <li><strong>Economia Circular:</strong> Práticas sustentáveis e responsabilidade socioambiental</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O triple bottom line avalia sucesso por três dimensões: lucro, pessoas e planeta. Os ODS são diretrizes importantes para empreendimentos sustentáveis.</p>
+                    </div>
+                    
+                    <div class="bizu">
+                        <h4>MNEMÔNICO</h4>
+                        <p>Triple Bottom Line = 3Ps: Profit, People, Planet (Lucro, Pessoas, Planeta)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 4 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 4</div>
+                    <h2>Protagonismo Juvenil e Projeto de Vida</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Princípios:</strong> Autonomia, participação e iniciativa dos jovens</li>
+                        <li><strong>Competências Socioemocionais:</strong> Desenvolvimento integral do indivíduo</li>
+                        <li><strong>Autoconhecimento:</strong> Base para autogestão e tomada de decisão</li>
+                        <li><strong>Projeto de Vida:</strong> Planejamento pessoal e profissional</li>
+                        <li><strong>Metas SMART:</strong> Específicas, Mensuráveis, Atingíveis, Relevantes, Temporais</li>
+                        <li><strong>Resiliência:</strong> Capacidade de superar adversidades</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O protagonismo juvenil prepara os jovens para serem agentes de transformação. Metas SMART aumentam significativamente as chances de sucesso.</p>
+                    </div>
+                    
+                    <div class="highlight">
+                        <h4>SMART</h4>
+                        <p>Específica - Mensurável - Atingível - Relevante - Temporal. Framework essencial para definir objetivos eficazes.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 5 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 5</div>
+                    <h2>Planejamento e Gestão de Projetos</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Planejamento Estratégico:</strong> Missão, visão, valores da organização</li>
+                        <li><strong>Metas e Objetivos:</strong> Definição clara do que se pretende alcançar</li>
+                        <li><strong>Estratégias:</strong> Organização e execução de planos</li>
+                        <li><strong>Canvas:</strong> Business Model Canvas e Lean Canvas</li>
+                        <li><strong>Plano de Negócios:</strong> Estrutura e componentes essenciais</li>
+                        <li><strong>Gestão de Recursos:</strong> Humanos, financeiros e materiais</li>
+                        <li><strong>Avaliação:</strong> Monitoramento e avaliação de resultados</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O Business Model Canvas é uma ferramenta visual que facilita o planejamento. Um bom plano de negócios é essencial para atrair investidores.</p>
+                    </div>
+                    
+                    <div class="bizu">
+                        <h4>DIFERENÇA</h4>
+                        <p>Business Model Canvas: foco no modelo de negócio. Lean Canvas: foco em problemas e soluções para startups.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 6 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 6</div>
+                    <h2>Inovação e Modelos de Negócios</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Tipos de Inovação:</strong> Produto, processo, organizacional, marketing</li>
+                        <li><strong>Gestão da Inovação:</strong> Portfólio, projetos e implementação</li>
+                        <li><strong>Modelos Inovadores:</strong> Disruptivos, plataformas, freemium, assinatura</li>
+                        <li><strong>Design Thinking:</strong> Empatia, definição, ideação, prototipagem, teste</li>
+                        <li><strong>Lean Startup:</strong> MVP (Produto Mínimo Viável) e pivotagem</li>
+                        <li><strong>Inovação Aberta:</strong> Colaboração com ecossistemas externos</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O MVP permite testar uma ideia com o mínimo de recursos. Pivotar significa ajustar o rumo baseado no feedback recebido.</p>
+                    </div>
+                    
+                    <div class="highlight">
+                        <h4>DESIGN THINKING</h4>
+                        <p>Processo centrado no usuário: 1) Empatia, 2) Definição, 3) Ideação, 4) Prototipagem, 5) Teste</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 7 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 7</div>
+                    <h2>Metodologias Ativas e Aprendizagem Baseada em Projetos</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Metodologias Ativas:</strong> Aplicação no contexto empreendedor</li>
+                        <li><strong>ABP:</strong> Princípios, etapas e implementação</li>
+                        <li><strong>Problematização:</strong> Investigação de questões reais</li>
+                        <li><strong>Colaboração:</strong> Trabalho em equipe e interdisciplinaridade</li>
+                        <li><strong>Apresentação:</strong> Pitch e storytelling eficazes</li>
+                        <li><strong>Avaliação:</strong> Por competências e resultados</li>
+                        <li><strong>Documentação:</strong> Portfólios e registro de processos</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>A ABP desenvolve competências através da resolução de problemas reais. Um bom pitch conta uma história convincente em pouco tempo.</p>
+                    </div>
+                    
+                    <div class="bizu">
+                        <h4>PITCH EFICAZ</h4>
+                        <p>Um bom pitch responde: 1) Problema, 2) Solução, 3) Mercado, 4) Diferencial, 5) Equipe, 6) Retorno</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 8 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 8</div>
+                    <h2>Marketing, Vendas e Comunicação</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Marketing:</strong> 4Ps - Produto, Preço, Praça, Promoção</li>
+                        <li><strong>Marketing Digital:</strong> Estratégias para redes sociais</li>
+                        <li><strong>Marca Pessoal:</strong> Construção e gestão da reputação</li>
+                        <li><strong>Vendas:</strong> Técnicas e processos de negociação</li>
+                        <li><strong>Comunicação:</strong> Assertividade e persuasão</li>
+                        <li><strong>Apresentação:</strong> Oratória e estruturação de ideias</li>
+                        <li><strong>Elevator Pitch:</strong> Apresentação concisa em pouco tempo</li>
+                        <li><strong>Networking:</strong> Construção de rede de contatos</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>Os 4Ps são a base do marketing tradicional. O elevator pitch deve ser preparado para oportunidades inesperadas.</p>
+                    </div>
+                    
+                    <div class="highlight">
+                        <h4>4Ps DO MARKETING</h4>
+                        <p>Produto (o que vende), Preço (quanto custa), Praça (onde vende), Promoção (como divulga)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 9 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 9</div>
+                    <h2>Gestão Financeira e Viabilidade</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Finanças Básicas:</strong> Receitas, custos, despesas, lucro</li>
+                        <li><strong>Fluxo de Caixa:</strong> Controle e projeção financeira</li>
+                        <li><strong>Formação de Preços:</strong> Estratégias e cálculos</li>
+                        <li><strong>Viabilidade Econômica:</strong> Análise de rentabilidade</li>
+                        <li><strong>Financiamento:</strong> Capital próprio, investidores, crowdfunding</li>
+                        <li><strong>Educação Financeira:</strong> Aplicação no empreendedorismo</li>
+                        <li><strong>Sustentabilidade:</strong> Viabilidade financeira a longo prazo</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O fluxo de caixa é mais importante que o lucro no curto prazo. O crowdfunding democratizou o acesso a recursos.</p>
+                    </div>
+                    
+                    <div class="bizu">
+                        <h4>FÓRMULA BÁSICA</h4>
+                        <p>Lucro = Receita - Custos - Despesas. Simples, mas essencial para qualquer negócio!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tópico 10 -->
+            <div class="topic-card">
+                <div class="topic-header">
+                    <div class="topic-number">Tópico 10</div>
+                    <h2>Legalização, Ética e Mundo do Trabalho</h2>
+                </div>
+                <div class="topic-content">
+                    <h3>Resumo do Conteúdo</h3>
+                    <ul>
+                        <li><strong>Formalização:</strong> MEI, ME, EPP - diferenças e vantagens</li>
+                        <li><strong>Tributação:</strong> Regimes simplificados e obrigações</li>
+                        <li><strong>Aspectos Legais:</strong> Contratos e responsabilidades</li>
+                        <li><strong>Ética:</strong> Transparência e conduta nos negócios</li>
+                        <li><strong>Propriedade Intelectual:</strong> Patentes, marcas, direitos autorais</li>
+                        <li><strong>Mundo do Trabalho:</strong> Empregabilidade, autoemprego, carreira</li>
+                        <li><strong>Competências:</strong> Soft skills e hard skills para o mercado</li>
+                    </ul>
+                    
+                    <div class="key-points">
+                        <h4>Pontos Principais</h4>
+                        <p>O MEI é a porta de entrada para formalização. Soft skills são cada vez mais valorizadas no mercado.</p>
+                    </div>
+                    
+                    <div class="highlight">
+                        <h4>DIFERENÇAS</h4>
+                        <p>MEI: até R$81 mil/ano. ME: até R$360 mil/ano. EPP: até R$4,8 milhões/ano. Conhecer os limites é crucial!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Educação Empreendedora - Resumos para Concurso Público | Desenvolvido para fins educacionais</p>
+        </div>
+    </footer>
+</body>
+</html>
